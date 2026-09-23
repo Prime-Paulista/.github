@@ -1,4 +1,4 @@
-<img width="3000" height="215" alt="frame_039_delay-0 04s" src="https://r2.fivemanage.com/Ib7YPP1sm9K5kqjZE0Czy/BannerdetailsZonaOesterp.png" />
+<img width="3000" height="215" alt="frame_039_delay-0 04s" src="https://r2.fivemanage.com/Ib7YPP1sm9K5kqjZE0Czy/BannerdetailsZonaOesteRP.gif" />
 
 ## 👋 Bem vindo a Zona Oeste RP
 Somos a 00 do tema são paulo no FiveM.
